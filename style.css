@@ -1,0 +1,860 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+  background-color: lightgray;
+  color: black;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 12px 40px;
+  border-bottom: 1px solid lightgray;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 10px;
+}
+
+.links img {
+  height: 22px;
+  cursor: pointer;
+}
+
+.link-item {
+  position: relative;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.link-item:hover {
+  color: deepskyblue;
+}
+
+.sub-links {
+  display: none;
+  position: absolute;
+  top: 120%;
+  left: 0;
+  background: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 200px;
+  z-index: 9999;
+}
+
+.link-item:hover .sub-links {
+  display: block;
+}
+
+.sub-links h4 {
+  font-weight: 500;
+  font-size: 14px;
+  padding: 6px 0;
+  color: black;
+}
+
+nav > ol:last-child {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+  color: darkblue;
+}
+
+nav > ol:last-child li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn {
+  background-color: deepskyblue;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background-color: teal;
+}
+
+.item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.item img {
+  max-width: 70%;
+  height: auto;
+}
+.item:hover{
+   transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.recharge-section {
+  background-color: white;
+  padding: 40px 60px;
+  text-align: left;
+  display:block;
+}
+
+.recharge-section h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: dimgray;
+  margin-bottom: 25px;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  flex-wrap:nowrap;
+}
+
+.container li {
+  width:120px;
+  background-color: aliceblue;
+  padding: 18px 10px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.container li img {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 8px;
+}
+
+.container li p {
+  margin-top: 5px;
+}
+
+.recharge-wrapper{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap:25px;
+}
+
+.right-image img:hover{
+   transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(183, 170, 170, 0.1);
+
+}
+
+.container1{
+  display: flex;
+  gap:25px;
+
+}
+.right-image img{
+  display: flex;
+  width:260px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,1);
+  transition: transform 0.3s ease;
+}
+
+.below-banner{
+  background-color: white;
+  padding: 20px 60px;
+}
+
+.two-images{
+  display: flex;
+  gap:25px;
+  justify-content: center;
+  align-items:center;
+ 
+}
+
+.two-images img{
+  width:45%;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transition: transform 0.25 ease,box-shadow 0.25 ease;
+}
+
+.two-images img:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  cursor:pointer;
+}
+
+.three-images{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.three-images img{
+  width:30%;
+  border-radius: 12px;
+  overflow: hidden;
+  object-fit: cover;
+  display: block;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: transform 0.23ease,box-shadow 0.25ease;
+}
+
+.three-images img:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px(0,0,0,0.12);
+  cursor:pointer;
+}
+
+
+
+/* Flight Box */
+.flight-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.2);
+}
+
+
+.tabs {
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+    color: gray;
+    margin-bottom: 10px;
+}
+.tabs span {
+    cursor: pointer;
+    padding: 5px;
+}
+.tabs span:hover {
+    color: dodgerblue;
+}
+.tabs .active {
+    color: dodgerblue;
+    border-bottom: 2px solid dodgerblue;
+    font-weight: bold;
+}
+
+.trip-type {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+
+.row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.box {
+    background-color: lightcyan;
+    padding: 12px;
+    border-radius: 8px;
+    flex: 1;
+    transition: 0.2s;
+    cursor: pointer;
+}
+.box:hover {
+    background-color: skyblue;
+}
+
+.box.wide {
+    flex: 2;
+}
+
+.box label {
+    font-size: 12px;
+    color: dimgray;
+}
+.box p {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.link {
+    color: dodgerblue;
+    cursor: pointer;
+}
+.link:hover {
+    text-decoration: underline;
+}
+
+.swap {
+    font-size: 22px;
+    color: dimgray;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.swap:hover {
+    color: dodgerblue;
+}
+
+
+.btn {
+    background-color: dodgerblue;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.btn:hover {
+    background-color: royalblue;
+}
+
+
+.fare-options {
+    font-size: 12px;
+    margin-top: 10px;
+    color: royalblue;
+    display: flex;
+    gap: 10px;
+}
+.fare-options span {
+    cursor: pointer;
+    padding: 3px 6px;
+    border-radius: 5px;
+}
+.fare-options span:hover {
+    background-color: lightyellow;
+}
+
+.upi-section{
+    padding: 20px;
+    width: 45%;
+    
+}
+
+.upi-logo {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.upi-section h1 {
+    font-size: 42px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.upi-section h1 span {
+    color: dodgerblue;
+}
+
+.upi-section p {
+    font-size: 18px;
+    color: dimgray;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    width: 85%;
+}
+
+.app-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.store-btn {
+    width: 160px;
+    height: auto;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.store-btn:hover {
+    opacity: 0.8;
+}
+
+.image2-section {
+    margin:0;   /* space above image */
+   
+}
+
+.image2-section img {
+    width: 380px;     /* adjust based on your requirement */
+    border-radius: 10px;
+}
+.upi-container{
+  display:flex;
+  align-items:center;
+  justify-content: center;
+  gap:20px;
+  margin-top: 30px;
+}
+
+.banner-wrapper{
+  padding: 0 15px;
+}
+
+.support-banner {
+    
+    background: linear-gradient(90deg, skyblue, dodgerblue);
+    padding: 15px 20px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: rgb(255, 255, 255);
+   
+}
+
+.support-logo {
+    width: 35px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 40px;
+}
+
+.support-banner p {
+    flex: 1;
+    font-size: 22px;
+    margin: 0;
+    color:white;
+}
+
+.learn-btn {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: whitesmoke;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.learn-btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: aliceblue; /* page bg */
+}
+
+/* container blocks */
+.block {
+  width: 48%;
+  background:linear-gradient(to bottom,rgba(0, 120,255,0.25) 0%,rgba(0, 120, 255, 0.08)55%);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: inline-block;
+  vertical-align: top;
+  margin: 20px;
+  text-align: center;
+}
+
+
+/* logos */
+.logo {
+  width: 130px;
+  margin-bottom: 15px;
+}
+
+/* Headings */
+h1 {
+  font-size: 38px;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 10px;
+  line-height:1.3;
+}
+
+/* Blue highlight text */
+.blue-text {
+  color: blue;
+  font-weight: bold;
+}
+
+/* Paragraph */
+p {
+  font-size: 15px;
+  color: dimgray;
+  margin-bottom: 20px;
+}
+
+/* Button */
+.btn {
+  background-color: royalblue;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.btn:hover {
+  background-color: dodgerblue;
+}
+
+/* Top image (cards image) */
+
+.cards-top img,
+.cards-bottom img,
+.family-img img {
+  width: 320px;
+  height: 230px;   /* same height for both card images */
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.2s;
+  display: block;
+  margin: auto;
+}
+/* hover animation for images */
+.cards-top img:hover,
+.cards-bottom img:hover,
+.family-img img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Spacing for top image */
+.cards-top {
+  margin-bottom: 15px;
+}
+
+/* Space below button before the second image */
+.btn {
+  margin-top: 10px;
+  margin-bottom: 18px;
+}
+
+/* Bottom image spacing */
+.cards-bottom {
+  margin-top: 8px;
+}
+
+.bank-strip{
+  width:120px;
+  height:auto;
+  margin-left: 12px;
+  vertical-align: middle;
+}
+
+
+.block {
+  width: 48%;        /* same width */
+  padding: 25px;       /* same padding */
+  background-color: white;
+  border-radius: 15px;
+  display: inline-block;
+  vertical-align: top;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  text-align: center;
+  margin: 20px ;   /* centers both blocks */
+}
+
+/* Logo styling same for both */
+.block .logo {
+  width: 75px;
+  margin-bottom: 12px;
+}
+
+/* H1 size */
+.block h1 {
+  font-size: 32px;     /* same font size */
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 10px;
+}
+
+/* Paragraph */
+.block p {
+  font-size: 15px;
+  margin-bottom: 18px;
+  color: gray;
+}
+
+/* Button same style */
+.btn {
+  padding: 10px 22px;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: skyblue;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* Images before/after button */
+.cards-top img,
+.family-img img {
+  width: 300px;
+  display: block;
+  margin: 0 auto 15px auto;   /* equal space */
+}
+
+/* Bottom image same size */
+.cards-bottom img {
+  width: 300px;
+  display: block;
+  margin: 15px auto 0 auto;
+}
+
+.upi-container{
+  display: flex;
+  justify-content: center;
+  gap:20px;
+}
+.block{
+  width:45%;
+  box-sizing: border-box;
+}
+
+
+
+.paytmMoneySection {
+  display: block;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  border-radius: 20px;
+  background: linear-gradient(
+      to bottom right,
+      rgba(0, 170, 255, 0.15),
+      rgba(240, 250, 255, 1)
+    ),
+    url("waves-bg.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.content {
+  width: 50%;
+}
+
+.logo {
+  width: 140px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #003f75;
+}
+
+.content p {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.learn-btn {
+  background-color: #007aff;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 18px;
+}
+
+.learn-btn:hover {
+  background-color: #005fcc;
+}
+
+.disclaimer {
+  font-size: 12px;
+  color: #5a5a5a;
+}
+
+.disclaimer a {
+  color: #007aff;
+  text-decoration: none;
+}
+
+.phoneImage img {
+  width: 650px;
+  display: block;
+}
+
+.paytmMoneySection {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  border-radius: 20px;
+  background: white; /* Top white */
+  overflow: hidden;
+}
+
+/* bottom wave area light color fade */
+.paytmMoneySection::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 40%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, white 0%, #e6f5ff 80%);
+  z-index: 1;
+}
+
+/* SVG wave */
+#wave-bg {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 200px;
+  z-index: 2;
+}
+
+.paytmMoneySection > * {
+  position: relative;
+  z-index: 3;
+}
+
+
+.paytmBusinessSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  background: white;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.businessWave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 65%;
+  pointer-events: none;
+}
+
+/* Left Content */
+.businessContent {
+  width: 50%;
+  z-index: 2;
+}
+
+.businessLogo {
+  width: 80px;
+  margin-bottom: 15px;
+}
+
+.businessContent h1 {
+  font-size: 38px;
+  color: black;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.blueText {
+  color: dodgerblue;
+  font-weight: bold;
+}
+
+.businessContent p {
+  font-size: 16px;
+  color: gray;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* Button */
+.learnBtn {
+  background: dodgerblue;
+  color: white;
+  padding: 12px 26px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.learnBtn:hover {
+  background: royalblue;
+}
+
+/* Right Side Image */
+.businessImages img {
+  width: 500px;
+  z-index: 2;
+  position: relative;
+  border-radius: 20px;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav > ol:last-child {
+    margin-top: 10px;
+  }
+
+  .item img {
+    max-width: 95%;
+  }
+
+  .recharge-section {
+    padding: 20px;
+  }
+
+  .container {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+  }
+}
